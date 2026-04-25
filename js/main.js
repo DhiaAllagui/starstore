@@ -118,10 +118,10 @@ if (orderForm) {
     const size = sizeEl ? sizeEl.textContent : 'Non spécifiée';
 
     // Format WhatsApp Message
-    const msg = `*NOUVELLE COMMANDE - SNEAKERS WORLD*\n\n` +
+    const msg = `*NOUVELLE COMMANDE - STAR STORE*\n\n` +
                 `*DÉTAILS DU PRODUIT*\n` +
                 `--------------------------\n` +
-                `MODÈLE : New Balance 2002R Mocha\n` +
+                `MODÈLE : Sélection Premium Star Store\n` +
                 `COLORIS : ${color}\n` +
                 `TAILLE : ${size}\n\n` +
                 `*INFOS CLIENT*\n` +
